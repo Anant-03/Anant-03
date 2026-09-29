@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Anant-03
-- 👀 I’m interested in coding
+- 👀 I’m interested in machine learning
 - 🌱 I’m currently learning c and python 
 - 
 - 📫 you can contact me through gotmareanant03@gmail.com
